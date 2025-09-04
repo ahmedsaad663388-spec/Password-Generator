@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>„Ê·œ ﬂ·„«  „—Ê—</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h2 class="owner">YOUSSEF SHAHEEN</h2>
+    <h1>?? „Ê·œ ﬂ·„«  „—Ê—</h1>
+
+    <label for="length">ÿÊ· ﬂ·„… «·„—Ê—:</label>
+    <input type="number" id="length" value="12" min="4" max="50">
+    <br>
+
+    <label for="type">‰Ê⁄ ﬂ·„… «·„—Ê—:</label>
+    <select id="type">
+      <option value="all">Õ—Ê› + √—ﬁ«„ + —„Ê“</option>
+      <option value="letters">Õ—Ê› ›ﬁÿ</option>
+      <option value="numbers">√—ﬁ«„ ›ﬁÿ</option>
+    </select>
+    <br>
+
+    <button onclick="generatePassword()">≈‰‘«¡ ﬂ·„… „—Ê—</button>
+    
+    <div class="password" id="output">«÷€ÿ ⁄·Ï «·“— ··Õ’Ê· ⁄·Ï ﬂ·„… „—Ê—</div>
+    <button class="copy-btn" onclick="copyPassword()">?? ‰”Œ ﬂ·„… «·„—Ê—</button>
+
+    <div class="strength">
+      <div id="strengthBar"></div>
+      <p id="strengthText">ó</p>
+    </div>
+  </div>
+
+  <!-- ≈‘⁄«— ‰”Œ -->
+  <div id="toast">?  „ ‰”Œ ﬂ·„… «·„—Ê—</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
